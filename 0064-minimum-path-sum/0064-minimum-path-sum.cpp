@@ -16,8 +16,7 @@ public:
 
         if(memo[i][j] != -1) return memo[i][j];
 
-        memo[i][j] = findMinSum(i+1, j, m, n, grid);
-        memo[i][j] = min(memo[i][j], findMinSum(i, j+1, m, n, grid));
+        memo[i][j] = min(findMinSum(i+1, j, m, n, grid), findMinSum(i, j+1, m, n, grid));
         if(memo[i][j] != INT_MAX) memo[i][j] += grid[i][j];
 
         return memo[i][j];
