@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0068-text-justification) |
+| [0072-edit-distance](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0091-decode-ways) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0064-minimum-path-sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0072-edit-distance](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0091-decode-ways) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0213-house-robber-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0213-house-robber-ii) |
