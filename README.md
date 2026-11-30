@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0045-jump-game-ii) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0268-missing-number) |
