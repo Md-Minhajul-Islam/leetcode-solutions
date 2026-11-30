@@ -8,7 +8,7 @@ public:
             minutes.push_back(min);
         }
         sort(minutes.begin(), minutes.end());
-        int mn = min(minutes.back()-minutes[0], 24*60-minutes.back()+minutes[0]);
+        int mn = 24*60-minutes.back()+minutes.front();
         for(int i = 1; i < minutes.size(); i++)
         {
             mn = min(mn, minutes[i]-minutes[i-1]);
