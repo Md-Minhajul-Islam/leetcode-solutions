@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0539-minimum-time-difference) |
 | [0746-min-cost-climbing-stairs](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0881-boats-to-save-people](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0214-shortest-palindrome](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0214-shortest-palindrome) |
 | [0468-validate-ip-address](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0468-validate-ip-address) |
+| [0539-minimum-time-difference](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0539-minimum-time-difference) |
 | [0763-partition-labels](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0763-partition-labels) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2306-naming-a-company](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2306-naming-a-company) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0539-minimum-time-difference) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0539-minimum-time-difference](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0539-minimum-time-difference) |
 | [0881-boats-to-save-people](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
