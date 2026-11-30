@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0046-permutations) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
