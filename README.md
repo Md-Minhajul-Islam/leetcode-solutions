@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0214-shortest-palindrome](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0214-shortest-palindrome) |
 | [0468-validate-ip-address](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0468-validate-ip-address) |
+| [0763-partition-labels](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0763-partition-labels) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2306-naming-a-company](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2306-naming-a-company) |
 | [2468-split-message-based-on-limit](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2468-split-message-based-on-limit) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0763-partition-labels](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Hash Table
 |  |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0763-partition-labels](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [2306-naming-a-company](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2306-naming-a-company) |
 | [2747-count-zero-request-servers](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0763-partition-labels](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/0763-partition-labels) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Md-Minhajul-Islam/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Ordered Set
